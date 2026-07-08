@@ -1,0 +1,8 @@
+# OS / editor artifacts
+Thumbs.db
+.DS_Store
+*.swp
+
+# Packaging output
+*.skill
+dist/
